@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>SciBuddy – Mécanique Terminale</title>
+<style>
+body { font-family: Arial, sans-serif; background:#f0f4f8; padding:20px; margin:0; }
+.container { max-width: 1000px; margin:auto; background:#fff; padding:30px; border-radius:12px; box-shadow:0 10px 20px rgba(0,0,0,0.1); }
+h1 { text-align:center; color:#1a73e8; margin-bottom:10px; }
+h2 { color:#1a73e8; margin-top:30px; }
+h3 { color:#333; margin-top:20px; }
+p, li { color:#444; line-height:1.6; }
+ul, ol { margin-left:20px; }
+.card { background:#eef7ff; padding:20px; border-radius:10px; margin-top:15px; box-shadow:0 4px 6px rgba(0,0,0,0.05); }
+.exercise { background:#fffbe6; padding:20px; border-radius:10px; margin-top:15px; border-left:5px solid #fbbc04; }
+.steps, .hint, .correction { background:#e6fff2; padding:15px; border-radius:10px; margin-top:10px; display:none; }
+button { margin-top:10px; padding:8px 12px; border:none; border-radius:6px; background:#1a73e8; color:white; cursor:pointer; font-weight:bold; }
+button:hover { background:#1666c1; }
+input { padding:6px 10px; border-radius:6px; border:1px solid #ccc; width:80px; margin-right:10px; }
+.chat-box { background:#fff3f0; padding:20px; border-radius:10px; margin-top:20px; }
+.chat-messages { max-height:300px; overflow-y:auto; border:1px solid #ccc; padding:10px; border-radius:6px; background:#fff; }
+.chat-input { margin-top:10px; display:flex; gap:10px; }
+.chat-input input { flex:1; padding:8px; border-radius:6px; border:1px solid #ccc; }
+.footer { text-align:center; color:#555; margin-top:40px; font-size:0.9em; }
+</style>
+</head>
+<body>
+
+<div class="container">
+<h1>📐⚛️ SciBuddy – Mécanique Terminale</h1>
+<p style="text-align:center;">Cours détaillés, exercices interactifs et chat IA avancé</p>
+
+<!-- ===================== INTRODUCTION AUX THÈMES ===================== -->
+<h2>🔹 Introduction aux concepts clés</h2>
+<div class="card">
+<h3>Vecteur</h3>
+<p>Un vecteur représente une grandeur qui a <strong>intensité</strong>, <strong>direction</strong> et <strong>sens</strong>. Exemple : une force appliquée sur un objet, la vitesse d’un objet.</p>
+
+<h3>Mouvement</h3>
+<p>Le mouvement décrit le déplacement d’un objet. On distingue le mouvement <strong>rectiligne uniforme</strong> (vitesse constante), <strong>rectiligne accéléré</strong> (accélération constante), et <strong>chute libre</strong> (accélération égale à g).</p>
+
+<h3>Énergie</h3>
+<p>L’énergie est la capacité à produire un travail. On distingue l’énergie <strong>cinétique</strong> (liée à la vitesse), l’énergie <strong>potentielle</strong> (liée à la hauteur) et le <strong>travail</strong> des forces.</p>
+
+<h3>Lois de Newton</h3>
+<p>Les lois de Newton décrivent le mouvement des objets :</p>
+<ul>
+<li>1ère loi : inertie, un objet reste au repos ou en mouvement uniforme si aucune force n’agit.</li>
+<li>2ème loi : ΣF = m × a, la force totale appliquée détermine l’accélération.</li>
+<li>3ème loi : action/réaction, toute force appliquée provoque une force opposée.</li>
+</ul>
+<p>💡 Astuce : toujours dessiner le système et identifier les forces avant de résoudre un problème.</p>
+</div>
+
+<!-- ===================== LEÇONS DÉTAILLÉES ===================== -->
+<h2>1️⃣ Lois de Newton</h2>
+<div class="card">
+<h3>Leçon détaillée</h3>
+<p>Pour résoudre les problèmes, identifie toutes les forces appliquées, représente-les par des vecteurs et applique ΣF = m × a. Vérifie toujours la direction et le sens des forces. Exemple : objet 2 kg, force 6 N → a = 3 m/s².</p>
+</div>
+
+<h2>2️⃣ Forces et vecteurs</h2>
+<div class="card">
+<h3>Leçon détaillée</h3>
+<ul>
+<li>Vecteurs : norme, direction, sens, point d’application</li>
+<li>Poids : P = m × g</li>
+<li>Force normale : N, réaction perpendiculaire au support</li>
+<li>Frottement : f = μ × N, s’oppose au mouvement</li>
+<li>Forces appliquées : traction, tension, poussée</li>
+</ul>
+<p>💡 Astuce : projeter les forces sur les axes x et y pour simplifier les calculs.</p>
+</div>
+
+<h2>3️⃣ Mouvement</h2>
+<div class="card">
+<h3>Leçon détaillée</h3>
+<ul>
+<li>Rectiligne uniforme : vitesse constante, a = 0</li>
+<li>Rectiligne accéléré : v = v0 + a t, x = x0 + v0 t + 0.5 a t²</li>
+<li>Chute libre : a = g ≈ 9,81 m/s²</li>
+<li>Exemple : objet lancé à 5 m/s avec a = 2 m/s² → x = x0 + 5t + t²</li>
+</ul>
+<p>💡 Astuce : identifie le type de mouvement avant d’appliquer les formules.</p>
+</div>
+
+<h2>4️⃣ Énergie</h2>
+<div class="card">
+<h3>Leçon détaillée</h3>
+<ul>
+<li>Énergie cinétique : Ec = 1/2 m v²</li>
+<li>Énergie potentielle : Ep = m g h</li>
+<li>Travail : W = F × d × cosθ</li>
+<li>Conservation : Ec + Ep reste constante sans forces non conservatives</li>
+<li>Exemple : masse 2 kg à 3 m/s → Ec = 9 J</li>
+</ul>
+<p>💡 Astuce : schématise toutes les énergies pour mieux visualiser le problème.</p>
+</div>
+
+<!-- ===================== EXERCICES COMPLETS ===================== -->
+<h2>✏️ Exercices interactifs</h2>
+
+<!-- ===================== EXERCICES LOIS DE NEWTON ===================== -->
+<h3>Lois de Newton</h3>
+<div class="exercise">
+<h4>Exercice 1 – Guidé</h4>
+<p>Objet 2 kg soumis à 6 N → calculer l'accélération</p>
+<button onclick="toggleDisplay('steps1')">Voir étapes</button>
+<div class="steps" id="steps1">
+<p>1️⃣ Identifier le système : objet 2 kg</p>
+<p>2️⃣ Lister les forces : seule force horizontale 6 N</p>
+<p>3️⃣ Appliquer ΣF = m × a → 6 = 2 × a</p>
+<p>4️⃣ Calcul : a = 3 m/s²</p>
+<button onclick="toggleDisplay('correction1')">Afficher correction</button>
+</div>
+<div class="correction" id="correction1">
+<p>✅ Accélération : a = 3 m/s²</p>
+</div>
+</div>
+
+<div class="exercise">
+<h4>Exercice 2 – Lampe-indice</h4>
+<p>Chariot 5 kg tiré par 20 N → calculer a</p>
+<input type="number" id="ex2Input" placeholder="m/s²">
+<button onclick="checkEx2()">Vérifier</button>
+<button onclick="toggleDisplay('hint2')">💡 Indice</button>
+<div class="hint" id="hint2">
+<p>Pour calculer a : ΣF = m × a → a = 20/5 = 4 m/s². La lampe rappelle qu’il faut identifier les forces, appliquer la 2ème loi et vérifier le sens des forces.</p>
+</div>
+<div class="correction" id="correction2">
+<p>✅ Accélération : a = 4 m/s²</p>
+</div>
+</div>
+
+<div class="exercise">
+<h4>Exercice 3 – Autonome</h4>
+<p>Objet 10 kg soumis à 50 N → calculer a</p>
+<input type="number" id="ex3Input" placeholder="m/s²">
+<button onclick="checkEx3()">Vérifier</button>
+<div class="hint" id="hint3">
+<p>Indice : ΣF = m × a, identifie les forces et applique a = 50/10</p>
+</div>
+<div class="correction" id="correction3">
+<p>✅ Accélération : a = 5 m/s²</p>
+</div>
+</div>
+
+<!-- ===================== EXERCICES FORCES ===================== -->
+<h3>Forces et vecteurs</h3>
+<div class="exercise">
+<h4>Exercice 1 – Guidé</h4>
+<p>Une caisse 3 kg subit un frottement f = 6 N et une poussée F = 18 N → calculer l’accélération.</p>
+<button onclick="toggleDisplay('stepsF1')">Voir étapes</button>
+<div class="steps" id="stepsF1">
+<p>1️⃣ ΣF = F - f = 18 - 6 = 12 N</p>
+<p>2️⃣ a = ΣF/m = 12/3 = 4 m/s²</p>
+<button onclick="toggleDisplay('correctionF1')">Afficher correction</button>
+</div>
+<div class="correction" id="correctionF1">
+<p>✅ Accélération : 4 m/s²</p>
+</div>
+</div>
+
+<div class="exercise">
+<h4>Exercice 2 – Lampe-indice</h4>
+<p>Traîneau 10 kg sur glace sans frottement, force appliquée 30 N → calculer a</p>
+<input type="number" id="exF2" placeholder="m/s²">
+<button onclick="checkExF2()">Vérifier</button>
+<button onclick="toggleDisplay('hintF2')">💡 Indice</button>
+<div class="hint" id="hintF2">
+<p>ΣF = F → a = F/m = 30/10 = 3 m/s². Lampe : sur glace pas de frottement.</p>
+</div>
+<div class="correction" id="correctionF2">
+<p>✅ Accélération : 3 m/s²</p>
+</div>
+</div>
+
+<div class="exercise">
+<h4>Exercice 3 – Autonome</h4>
+<p>Bloc 6 kg, poussée 24 N, frottement 6 N → calculer a</p>
+<input type="number" id="exF3" placeholder="m/s²">
+<button onclick="checkExF3()">Vérifier</button>
+<div class="hint" id="hintF3">
+<p>Indice : ΣF = 24-6 = 18 → a = 18/6 = 3 m/s²</p>
+</div>
+<div class="correction" id="correctionF3">
+<p>✅ Accélération : 3 m/s²</p>
+</div>
+</div>
+
+<!-- ===================== EXERCICES MOUVEMENT ===================== -->
+<h3>Mouvement</h3>
+<div class="exercise">
+<h4>Exercice 1 – Guidé</h4>
+<p>Voiture accélère à 2 m/s² pendant 5 s, v0 = 0 → calculer v et x.</p>
+<button onclick="toggleDisplay('stepsM1')">Voir étapes</button>
+<div class="steps" id="stepsM1">
+<p>v = v0 + a t = 0 + 2*5 = 10 m/s</p>
+<p>x = x0 + v0 t + 0.5 a t² = 0 + 0 + 0.5*2*25 = 25 m</p>
+<button onclick="toggleDisplay('correctionM1')">Afficher correction</button>
+</div>
+<div class="correction" id="correctionM1">
+<p>✅ v = 10 m/s, x = 25 m</p>
+</div>
+</div>
+
+<div class="exercise">
+<h4>Exercice 2 – Lampe-indice</h4>
+<p>Balle chute libre 4 m → calculer temps de chute (g=9,81)</p>
+<input type="number" id="exM2" placeholder="s">
+<button onclick="checkExM2()">Vérifier</button>
+<button onclick="toggleDisplay('hintM2')">💡 Indice</button>
+<div class="hint" id="hintM2">
+<p>Utilise x = 0.5 g t² → t = √(2x/g) ≈ √(8/9.81) ≈ 0.9 s</p>
+</div>
+<div class="correction" id="correctionM2">
+<p>✅ t ≈ 0.9 s</p>
+</div>
+</div>
+
+<div class="exercise">
+<h4>Exercice 3 – Autonome</h4>
+<p>Objet lancé verticalement 5 m/s → hauteur max ?</p>
+<input type="number" id="exM3" placeholder="m">
+<button onclick="checkExM3()">Vérifier</button>
+<div class="hint" id="hintM3">
+<p>Indice : v² = v0² - 2 g h → h = v0²/(2 g) ≈ 5²/(2*9.81) ≈ 1.28 m</p>
+</div>
+<div class="correction" id="correctionM3">
+<p>✅ h ≈ 1.28 m</p>
+</div>
+</div>
+
+<!-- ===================== EXERCICES ENERGIE ===================== -->
+<h3>Énergie</h3>
+<div class="exercise">
+<h4>Exercice 1 – Guidé</h4>
+<p>Masse 2 kg à 3 m/s → Ec = ?</p>
+<button onclick="toggleDisplay('stepsE1')">Voir étapes</button>
+<div class="steps" id="stepsE1">
+<p>Ec = 0.5 m v² = 0.5*2*3² = 9 J</p>
+<button onclick="toggleDisplay('correctionE1')">Afficher correction</button>
+</div>
+<div class="correction" id="correctionE1">
+<p>✅ Ec = 9 J</p>
+</div>
+</div>
+
+<div class="exercise">
+<h4>Exercice 2 – Lampe-indice</h4>
+<p>Masse 1 kg à 2 m hauteur → Ep = ?</p>
+<input type="number" id="exE2" placeholder="J">
+<button onclick="checkExE2()">Vérifier</button>
+<button onclick="toggleDisplay('hintE2')">💡 Indice</button>
+<div class="hint" id="hintE2">
+<p>Ep = m g h = 1*9.81*2 ≈ 19.62 J</p>
+</div>
+<div class="correction" id="correctionE2">
+<p>✅ Ep ≈ 19.62 J</p>
+</div>
+</div>
+
+<div class="exercise">
+<h4>Exercice 3 – Autonome</h4>
+<p>Travail F=10 N, déplacement 3 m, θ=0° → W = ?</p>
+<input type="number" id="exE3" placeholder="J">
+<button onclick="checkExE3()">Vérifier</button>
+<div class="hint" id="hintE3">
+<p>Indice : W = F d cosθ = 10*3*1 = 30 J</p>
+</div>
+<div class="correction" id="correctionE3">
+<p>✅ W = 30 J</p>
+</div>
+</div>
+
+<!-- ===================== CHAT IA ===================== -->
+<h2>💬 Chat interactif IA</h2>
+<div class="chat-box">
+<div class="chat-messages" id="chatMessages"></div>
+<div class="chat-input">
+<input type="text" id="chatInput" placeholder="Pose ta question ici...">
+<button onclick="sendMessage()">Envoyer</button>
+</div>
+</div>
+
+<p class="footer">SciBuddy – Version test gratuite – Ne remplace pas un professeur</p>
+
+</div>
+
+<script>
+function toggleDisplay(id){ var e=document.getElementById(id); e.style.display=(e.style.display==='block')?'none':'block'; }
+
+function checkEx2(){ var val=parseFloat(document.getElementById('ex2Input').value); if(val===4){document.getElementById('correction2').style.display='block'; document.getElementById('hint2').style.display='none';} else{document.getElementById('hint2').style.display='block';} }
+function checkEx3(){ var val=parseFloat(document.getElementById('ex3Input').value); if(val===5){document.getElementById('correction3').style.display='block'; document.getElementById('hint3').style.display='none';} else{document.getElementById('hint3').style.display='block';} }
+
+function checkExF2(){ var val=parseFloat(document.getElementById('exF2').value); if(val===3){document.getElementById('correctionF2').style.display='block'; document.getElementById('hintF2').style.display='none';} else{document.getElementById('hintF2').style.display='block';} }
+function checkExF3(){ var val=parseFloat(document.getElementById('exF3').value); if(val===3){document.getElementById('correctionF3').style.display='block'; document.getElementById('hintF3').style.display='none';} else{document.getElementById('hintF3').style.display='block';} }
+
+function checkExM2(){ var val=parseFloat(document.getElementById('exM2').value); if(Math.abs(val-0.9)<0.1){document.getElementById('correctionM2').style.display='block'; document.getElementById('hintM2').style.display='none';} else{document.getElementById('hintM2').style.display='block';} }
+function checkExM3(){ var val=parseFloat(document.getElementById('exM3').value); if(Math.abs(val-1.28)<0.1){document.getElementById('correctionM3').style.display='block'; document.getElementById('hintM3').style.display='none';} else{document.getElementById('hintM3').style.display='block';} }
+
+function checkExE2(){ var val=parseFloat(document.getElementById('exE2').value); if(Math.abs(val-19.62)<0.1){document.getElementById('correctionE2').style.display='block'; document.getElementById('hintE2').style.display='none';} else{document.getElementById('hintE2').style.display='block';} }
+function checkExE3(){ var val=parseFloat(document.getElementById('exE3').value); if(val===30){document.getElementById('correctionE3').style.display='block'; document.getElementById('hintE3').style.display='none';} else{document.getElementById('hintE3').style.display='block';} }
+
+// Chat IA avancé
+function sendMessage(){
+  var input=document.getElementById('chatInput'); var msg=input.value.trim().toLowerCase(); if(msg==='') return;
+  var chat=document.getElementById('chatMessages'); var userMsg=document.createElement('p'); userMsg.innerHTML='<strong>Moi :</strong> '+msg; chat.appendChild(userMsg);
+  var aiMsg=document.createElement('p'); aiMsg.innerHTML='<strong>SciBuddy :</strong> ';
+  if(msg.includes('newton')||msg.includes('loi')) aiMsg.innerHTML+='Pour les lois de Newton : identifie toutes les forces, applique ΣF = m × a et vérifie le sens des forces.';
+  else if(msg.includes('force')||msg.includes('vecteur')) aiMsg.innerHTML+='Liste toutes les forces, indique leur point d’application, direction et sens, projette sur les axes si nécessaire.';
+  else if(msg.includes('vitesse')||msg.includes('mouvement')) aiMsg.innerHTML+='Utilise v = v0 + a t et x = x0 + v0 t + 0.5 a t². Identifie le type de mouvement.';
+  else if(msg.includes('énergie')||msg.includes('travail')) aiMsg.innerHTML+='Ec = 1/2 m v², Ep = m g h, W = F × d × cosθ. Vérifie la conservation de l’énergie si nécessaire.';
+  else if(msg.includes('indice')||msg.includes('aide')) aiMsg.innerHTML+='Utilise la lampe-indice pour obtenir un rappel des étapes et formules à appliquer.';
+  else aiMsg.innerHTML+='Précise le type de problème (force, Newton, mouvement, énergie) pour que je te guide étape par étape.';
+  chat.appendChild(aiMsg); chat.scrollTop=chat.scrollHeight; input.value='';
+}
+</script>
+
+</body>
+</html>
+
+
